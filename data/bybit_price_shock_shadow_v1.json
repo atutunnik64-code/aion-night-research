@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_PRICE_SHOCK_V1",
   "rule_frozen_at": 1790835156.6301072,
-  "last_processed_ts": 1795895203.381,
+  "last_processed_ts": 1795915427.272,
   "last_event_ts": {
     "DOGEUSDT": 1795860607.917,
     "ADAUSDT": 1795860607.917,
@@ -16,20 +16,7 @@
     "ETHUSDT": 1795860609.228,
     "BNBUSDT": 1795802759.402
   },
-  "pending": [
-    {
-      "id": "AAVEUSDT:1795891749",
-      "symbol": "AAVEUSDT",
-      "venue": "Bybit",
-      "ts": 1795891749.368,
-      "due_ts": 1795895349.368,
-      "move_15m_pct": -1.1252813203300849,
-      "entry": 92.26,
-      "continuation_side": -1.0,
-      "reversal_side": 1.0,
-      "round_trip_cost": 0.0012
-    }
-  ],
+  "pending": [],
   "resolved": [
     {
       "id": "DOGEUSDT:1790891131",
@@ -7176,12 +7163,30 @@
       "continuation_paper_equity": 112.57205484472718,
       "reversal_net_return_pct": -0.8089128094725527,
       "reversal_paper_equity": 84.49264462735559
+    },
+    {
+      "id": "AAVEUSDT:1795891749",
+      "symbol": "AAVEUSDT",
+      "venue": "Bybit",
+      "ts": 1795891749.368,
+      "due_ts": 1795895349.368,
+      "move_15m_pct": -1.1252813203300849,
+      "entry": 92.26,
+      "continuation_side": -1.0,
+      "reversal_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "exit": 91.65,
+      "exit_ts": 1795911975.368,
+      "continuation_net_return_pct": 0.5411749403858669,
+      "continuation_paper_equity": 112.60251543226204,
+      "reversal_net_return_pct": -0.7811749403858669,
+      "reversal_paper_equity": 84.45964285904068
     }
   ],
-  "continuation_equity": 112.57205484472718,
+  "continuation_equity": 112.60251543226204,
   "continuation_peak": 117.09007329476879,
   "continuation_max_dd_pct": -4.103808422981691,
-  "reversal_equity": 84.49264462735559,
+  "reversal_equity": 84.45964285904068,
   "reversal_peak": 100.84669250025122,
   "reversal_max_dd_pct": -18.252520990049558,
   "last_new_events": 0
