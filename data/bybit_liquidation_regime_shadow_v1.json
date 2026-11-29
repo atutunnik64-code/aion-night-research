@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_LIQUIDATION_REGIME_V1",
   "rule_frozen_at": 1790832884.3502889,
-  "last_bucket": 29932412,
+  "last_bucket": 29932953,
   "last_signal_ts": {
     "BTCUSDT:BUY": 1795767480,
     "BTCUSDT:SELL": 1795705740,
@@ -9,9 +9,28 @@
     "XRPUSDT:SELL": 1791338460,
     "AAVEUSDT:SELL": 1791338520,
     "SUIUSDT:SELL": 1791338520,
-    "SOLUSDT:SELL": 1791852720
+    "SOLUSDT:SELL": 1791852720,
+    "ETHUSDT:BUY": 1795976220
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "ETHUSDT:29932936:BUY",
+      "symbol": "ETHUSDT",
+      "ts": 1795976220,
+      "due_ts": 1795979820,
+      "pressure_side": "BUY",
+      "liquidation_notional": 558528.8367,
+      "liquidation_events": 33,
+      "oi_15m_pct": -0.4740881067392899,
+      "entry": 1674.23,
+      "continuation_side": 1.0,
+      "recovery_side": -1.0,
+      "funding_rate": 4.197e-05,
+      "next_funding_time": 1795996800000,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    }
+  ],
   "resolved": [
     {
       "id": "BTCUSDT:29848817:BUY",
