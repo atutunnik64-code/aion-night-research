@@ -1,7 +1,7 @@
 {
   "version": "FUNDING_RESET_BYBIT_V1",
   "rule_frozen_at": 1790832884.3532043,
-  "last_processed_ts": 1796532534.782,
+  "last_processed_ts": 1796566276.102,
   "last_event_nft": {
     "XRPUSDT": 1796400000000,
     "DOGEUSDT": 1796400000000,
@@ -9,14 +9,28 @@
     "SUIUSDT": 1796486400000,
     "BTCUSDT": 1796140800000,
     "ETHUSDT": 1796428800000,
-    "SOLUSDT": 1796428800000,
+    "SOLUSDT": 1796544000000,
     "ADAUSDT": 1796515200000,
     "LTCUSDT": 1796486400000,
     "AAVEUSDT": 1796515200000,
     "AVAXUSDT": 1796515200000,
     "BNBUSDT": 1796428800000
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "SOLUSDT:1796544000000",
+      "symbol": "SOLUSDT",
+      "ts": 1796562787.401,
+      "funding_time_ms": 1796544000000,
+      "pre_funding_rate": -0.0001595,
+      "entry": 61.487,
+      "due_ts": 1796566387.401,
+      "revert_side": 1.0,
+      "continue_side": -1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    }
+  ],
   "resolved": [
     {
       "id": "XRPUSDT:1790899200000",
