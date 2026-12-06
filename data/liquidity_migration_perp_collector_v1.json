@@ -1,25 +1,25 @@
 {
   "version": "LIQUIDITY_MIGRATION_PERP_COLLECTOR_V1",
-  "snapshot_count": 9067,
+  "snapshot_count": 9169,
   "started_at": 1790832319.6316378,
   "last": {
-    "ts": 1796566293.7929888,
+    "ts": 1796597035.7155657,
     "market": "USDT_PERPETUAL",
     "symbols": {
       "BTCUSDT": {
         "venues": {
           "OKX": {
-            "bid": 45995.3,
-            "ask": 45995.4,
-            "mid": 45995.350000000006,
-            "spread_bps": 0.021741351834414502,
-            "bid_depth_quote": 21405643.2,
-            "ask_depth_quote": 19469905.938,
-            "depth_quote": 40875549.138,
-            "imbalance": 0.04735685031324602,
-            "funding_rate": -6.42874188958e-05,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 45843.5,
+            "ask": 45843.6,
+            "mid": 45843.55,
+            "spread_bps": 0.02181334322282069,
+            "bid_depth_quote": 989697.142,
+            "ask_depth_quote": 6444489.437,
+            "depth_quote": 7434186.579,
+            "imbalance": -0.7337443359854098,
+            "funding_rate": 2.51082260117e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -30,17 +30,17 @@
       "ETHUSDT": {
         "venues": {
           "OKX": {
-            "bid": 1420.72,
-            "ask": 1420.73,
-            "mid": 1420.725,
-            "spread_bps": 0.07038684610716217,
-            "bid_depth_quote": 2311122.1543,
-            "ask_depth_quote": 1518472.4445,
-            "depth_quote": 3829594.5988,
-            "imbalance": 0.2069800573795399,
-            "funding_rate": -6.38937601249e-05,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 1430.22,
+            "ask": 1430.23,
+            "mid": 1430.225,
+            "spread_bps": 0.06991931311262078,
+            "bid_depth_quote": 1320878.7893,
+            "ask_depth_quote": 1859521.8875000002,
+            "depth_quote": 3180400.6768000005,
+            "imbalance": -0.16936328247230867,
+            "funding_rate": -5.52950476675e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -51,17 +51,17 @@
       "SOLUSDT": {
         "venues": {
           "OKX": {
-            "bid": 60.88,
-            "ask": 60.89,
-            "mid": 60.885000000000005,
-            "spread_bps": 1.6425755584759116,
-            "bid_depth_quote": 1721210.38,
-            "ask_depth_quote": 1372630.8699,
-            "depth_quote": 3093841.2499,
-            "imbalance": 0.11266884172265358,
-            "funding_rate": -0.0001448831040789,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 60.7,
+            "ask": 60.71,
+            "mid": 60.705,
+            "spread_bps": 1.6474464579907533,
+            "bid_depth_quote": 1127112.3682,
+            "ask_depth_quote": 1134154.5326,
+            "depth_quote": 2261266.9008,
+            "imbalance": -0.003114256170958289,
+            "funding_rate": -5.02208666463e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -72,17 +72,17 @@
       "XRPUSDT": {
         "venues": {
           "OKX": {
-            "bid": 0.7704,
-            "ask": 0.7705,
-            "mid": 0.77045,
-            "spread_bps": 1.2980269989615323,
-            "bid_depth_quote": 6812.058373,
-            "ask_depth_quote": 6735.482531,
-            "depth_quote": 13547.540904,
-            "imbalance": 0.005652379464482051,
-            "funding_rate": -3.38915833331e-05,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 0.7669,
+            "ask": 0.767,
+            "mid": 0.76695,
+            "spread_bps": 1.3039509714429798,
+            "bid_depth_quote": 3915.507612,
+            "ask_depth_quote": 4591.507693,
+            "depth_quote": 8507.015304999999,
+            "imbalance": -0.07946383740519199,
+            "funding_rate": -5.39743026125e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -93,17 +93,17 @@
       "DOGEUSDT": {
         "venues": {
           "OKX": {
-            "bid": 0.0478,
-            "ask": 0.04781,
-            "mid": 0.047805,
-            "spread_bps": 2.0920502092036664,
-            "bid_depth_quote": 794.0171938999999,
-            "ask_depth_quote": 931.0836747,
-            "depth_quote": 1725.1008686,
-            "imbalance": -0.07945418340159777,
-            "funding_rate": -0.0001025496022278,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 0.04857,
+            "ask": 0.04858,
+            "mid": 0.048575,
+            "spread_bps": 2.058884084825685,
+            "bid_depth_quote": 555.9988326,
+            "ask_depth_quote": 540.0963147,
+            "depth_quote": 1096.0951473,
+            "imbalance": 0.014508337108482353,
+            "funding_rate": 1.08289824904e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -114,17 +114,17 @@
       "ADAUSDT": {
         "venues": {
           "OKX": {
-            "bid": 0.1264,
-            "ask": 0.1265,
-            "mid": 0.12645,
-            "spread_bps": 7.911392405062223,
-            "bid_depth_quote": 9449.76957,
-            "ask_depth_quote": 9032.33355,
-            "depth_quote": 18482.10312,
-            "imbalance": 0.022585958821335753,
-            "funding_rate": -0.0001691794002922,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 0.1273,
+            "ask": 0.1274,
+            "mid": 0.12735000000000002,
+            "spread_bps": 7.855459544383603,
+            "bid_depth_quote": 6146.067440000001,
+            "ask_depth_quote": 6297.48059,
+            "depth_quote": 12443.548030000002,
+            "imbalance": -0.012168004626571074,
+            "funding_rate": 0.0001,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -135,17 +135,17 @@
       "LINKUSDT": {
         "venues": {
           "OKX": {
-            "bid": 7.501,
-            "ask": 7.502,
-            "mid": 7.5015,
-            "spread_bps": 1.3331555792550631,
-            "bid_depth_quote": 97528.529,
-            "ask_depth_quote": 87464.0094,
-            "depth_quote": 184992.5384,
-            "imbalance": 0.0544050029641628,
-            "funding_rate": -4.32435469056e-05,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 7.48,
+            "ask": 7.481,
+            "mid": 7.4805,
+            "spread_bps": 1.3368983957207092,
+            "bid_depth_quote": 79481.8113,
+            "ask_depth_quote": 90497.2478,
+            "depth_quote": 169979.0591,
+            "imbalance": -0.06480466804748888,
+            "funding_rate": -8.0569482345e-06,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -156,17 +156,17 @@
       "AVAXUSDT": {
         "venues": {
           "OKX": {
-            "bid": 5.594,
-            "ask": 5.595,
-            "mid": 5.5945,
-            "spread_bps": 1.7876296031449357,
-            "bid_depth_quote": 79741.6013,
-            "ask_depth_quote": 77482.6965,
-            "depth_quote": 157224.2978,
-            "imbalance": 0.014367402695437508,
-            "funding_rate": -7.52073485496e-05,
-            "funding_time": 1796572800000,
-            "next_funding_time": 1796601600000,
+            "bid": 5.636,
+            "ask": 5.637,
+            "mid": 5.6365,
+            "spread_bps": 1.774308019870663,
+            "bid_depth_quote": 100965.3396,
+            "ask_depth_quote": 107810.65669999999,
+            "depth_quote": 208775.9963,
+            "imbalance": -0.03278785502794885,
+            "funding_rate": -1.29200902645e-05,
+            "funding_time": 1796601600000,
+            "next_funding_time": 1796630400000,
             "funding_interval_hours": 8.0,
             "depth_share": 1.0
           }
@@ -194,5 +194,5 @@
       "AVAXUSDT:Bybit": "HTTP Error 403: Forbidden"
     }
   },
-  "last_refresh": 1796566293.7929888
+  "last_refresh": 1796597035.7155657
 }
