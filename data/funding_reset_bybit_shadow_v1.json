@@ -1,9 +1,9 @@
 {
   "version": "FUNDING_RESET_BYBIT_V1",
   "rule_frozen_at": 1790832884.3532043,
-  "last_processed_ts": 1796659144.981,
+  "last_processed_ts": 1796706744.668,
   "last_event_nft": {
-    "XRPUSDT": 1796400000000,
+    "XRPUSDT": 1796659200000,
     "DOGEUSDT": 1796400000000,
     "LINKUSDT": 1796515200000,
     "SUIUSDT": 1796486400000,
@@ -18,15 +18,15 @@
   },
   "pending": [
     {
-      "id": "ADAUSDT:1796630400000",
-      "symbol": "ADAUSDT",
-      "ts": 1796655653.916,
-      "funding_time_ms": 1796630400000,
-      "pre_funding_rate": 0.0001,
-      "entry": 0.1296,
-      "due_ts": 1796659253.916,
-      "revert_side": -1.0,
-      "continue_side": 1.0,
+      "id": "XRPUSDT:1796659200000",
+      "symbol": "XRPUSDT",
+      "ts": 1796703243.37,
+      "funding_time_ms": 1796659200000,
+      "pre_funding_rate": -0.00010092,
+      "entry": 0.7881,
+      "due_ts": 1796706843.37,
+      "revert_side": 1.0,
+      "continue_side": -1.0,
       "round_trip_cost": 0.0012,
       "allocation_fraction": 0.05
     }
@@ -4706,12 +4706,29 @@
       "exit_ts": 1796655653.481,
       "revert_net_return_pct": 1.9222412288357507,
       "continue_net_return_pct": -2.1622412288357507
+    },
+    {
+      "id": "ADAUSDT:1796630400000",
+      "symbol": "ADAUSDT",
+      "ts": 1796655653.916,
+      "funding_time_ms": 1796630400000,
+      "pre_funding_rate": 0.0001,
+      "entry": 0.1296,
+      "due_ts": 1796659253.916,
+      "revert_side": -1.0,
+      "continue_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05,
+      "exit": 0.1285,
+      "exit_ts": 1796703241.916,
+      "revert_net_return_pct": 0.7287654320987526,
+      "continue_net_return_pct": -0.9687654320987525
     }
   ],
-  "revert_equity": 117.34703310863809,
+  "revert_equity": 117.38979233928254,
   "revert_peak": 117.64701862532057,
   "revert_max_dd_pct": -1.978053890120668,
-  "continue_equity": 82.2702517397642,
+  "continue_equity": 82.23040145177643,
   "continue_peak": 100.34124000727584,
   "continue_max_dd_pct": -18.080187982166663,
   "last_new_events": 0
