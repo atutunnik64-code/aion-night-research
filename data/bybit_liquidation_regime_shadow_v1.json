@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_LIQUIDATION_REGIME_V1",
   "rule_frozen_at": 1790832884.3502889,
-  "last_bucket": 29946445,
+  "last_bucket": 29947280,
   "last_signal_ts": {
     "BTCUSDT:BUY": 1795767480,
     "BTCUSDT:SELL": 1796783580,
@@ -12,25 +12,7 @@
     "SOLUSDT:SELL": 1796299800,
     "ETHUSDT:BUY": 1795976220
   },
-  "pending": [
-    {
-      "id": "BTCUSDT:29946392:SELL",
-      "symbol": "BTCUSDT",
-      "ts": 1796783580,
-      "due_ts": 1796787180,
-      "pressure_side": "SELL",
-      "liquidation_notional": 250442.7275,
-      "liquidation_events": 20,
-      "oi_15m_pct": -1.8615915005012473,
-      "entry": 47124.4,
-      "continuation_side": -1.0,
-      "recovery_side": 1.0,
-      "funding_rate": -2.242e-05,
-      "next_funding_time": 1796803200000,
-      "round_trip_cost": 0.0012,
-      "allocation_fraction": 0.05
-    }
-  ],
+  "pending": [],
   "resolved": [
     {
       "id": "BTCUSDT:29848817:BUY",
@@ -581,13 +563,35 @@
       "funding_crossed": true,
       "continuation_net_return_pct": -2.7032675397979022,
       "recovery_net_return_pct": 2.463267539797902
+    },
+    {
+      "id": "BTCUSDT:29946392:SELL",
+      "symbol": "BTCUSDT",
+      "ts": 1796783580,
+      "due_ts": 1796787180,
+      "pressure_side": "SELL",
+      "liquidation_notional": 250442.7275,
+      "liquidation_events": 20,
+      "oi_15m_pct": -1.8615915005012473,
+      "entry": 47124.4,
+      "continuation_side": -1.0,
+      "recovery_side": 1.0,
+      "funding_rate": -2.242e-05,
+      "next_funding_time": 1796803200000,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05,
+      "exit": 50779.8,
+      "exit_ts": 1796833393.459,
+      "funding_crossed": true,
+      "continuation_net_return_pct": -7.879157737919212,
+      "recovery_net_return_pct": 7.639157737919211
     }
   ],
-  "continuation_equity": 98.23247501925813,
+  "continuation_equity": 97.84548043642667,
   "continuation_peak": 100.06274936444612,
-  "continuation_max_dd_pct": -1.8291265798841994,
-  "recovery_equity": 101.49009633968713,
-  "recovery_peak": 101.49009633968713,
+  "continuation_max_dd_pct": -2.2158784783573804,
+  "recovery_equity": 101.87774576707488,
+  "recovery_peak": 101.87774576707488,
   "recovery_max_dd_pct": -0.16751152036488248,
   "last_new_events": 0
 }
