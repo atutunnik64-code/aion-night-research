@@ -1,22 +1,62 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1797227699.581,
+  "last_processed_ts": 1797290109.402,
   "last_event_ts": {
     "AAVEUSDT": 1795708389.868,
-    "AVAXUSDT": 1796492700.282,
+    "AVAXUSDT": 1797289928.481,
     "LTCUSDT": 1796492700.881,
-    "SUIUSDT": 1796492700.472,
+    "SUIUSDT": 1797289987.072,
     "ADAUSDT": 1796514871.717,
     "SOLUSDT": 1795943912.401,
     "DOGEUSDT": 1795708025.415,
     "LINKUSDT": 1795708210.45,
-    "ETHUSDT": 1795707423.228,
+    "ETHUSDT": 1797289502.128,
     "XRPUSDT": 1796493420.97,
     "BNBUSDT": 1791339712.18,
     "BTCUSDT": 1791853973.783
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "ETHUSDT:1797289502",
+      "symbol": "ETHUSDT",
+      "venue": "Bybit",
+      "ts": 1797289502.128,
+      "due_ts": 1797293102.128,
+      "compression_ratio": 0.43601996736763965,
+      "breakout_move_pct": -0.61860300029698,
+      "entry": 1371.99,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "AVAXUSDT:1797289928",
+      "symbol": "AVAXUSDT",
+      "venue": "Bybit",
+      "ts": 1797289928.481,
+      "due_ts": 1797293528.481,
+      "compression_ratio": 0.4100821356063005,
+      "breakout_move_pct": 0.5818181818181722,
+      "entry": 5.532,
+      "breakout_side": 1.0,
+      "fakeout_side": -1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "SUIUSDT:1797289987",
+      "symbol": "SUIUSDT",
+      "venue": "Bybit",
+      "ts": 1797289987.072,
+      "due_ts": 1797293587.072,
+      "compression_ratio": 0.44428487189715965,
+      "breakout_move_pct": 0.41520979020979176,
+      "entry": 0.5514,
+      "breakout_side": 1.0,
+      "fakeout_side": -1.0,
+      "round_trip_cost": 0.0012
+    }
+  ],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
