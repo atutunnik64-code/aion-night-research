@@ -1,11 +1,11 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1797356222.316,
+  "last_processed_ts": 1797411382.55,
   "last_event_ts": {
     "AAVEUSDT": 1795708389.868,
     "AVAXUSDT": 1797289928.481,
-    "LTCUSDT": 1796492700.881,
+    "LTCUSDT": 1797409931.686,
     "SUIUSDT": 1797289987.072,
     "ADAUSDT": 1796514871.717,
     "SOLUSDT": 1795943912.401,
@@ -16,7 +16,21 @@
     "BNBUSDT": 1791339712.18,
     "BTCUSDT": 1791853973.783
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "LTCUSDT:1797409931",
+      "symbol": "LTCUSDT",
+      "venue": "Bybit",
+      "ts": 1797409931.686,
+      "due_ts": 1797413531.686,
+      "compression_ratio": 0.4461261005405992,
+      "breakout_move_pct": -0.8278145695364225,
+      "entry": 41.93,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    }
+  ],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
