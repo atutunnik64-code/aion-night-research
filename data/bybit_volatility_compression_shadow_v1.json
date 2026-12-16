@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1797411382.55,
+  "last_processed_ts": 1797450469.686,
   "last_event_ts": {
     "AAVEUSDT": 1795708389.868,
     "AVAXUSDT": 1797289928.481,
@@ -16,21 +16,7 @@
     "BNBUSDT": 1791339712.18,
     "BTCUSDT": 1791853973.783
   },
-  "pending": [
-    {
-      "id": "LTCUSDT:1797409931",
-      "symbol": "LTCUSDT",
-      "venue": "Bybit",
-      "ts": 1797409931.686,
-      "due_ts": 1797413531.686,
-      "compression_ratio": 0.4461261005405992,
-      "breakout_move_pct": -0.8278145695364225,
-      "entry": 41.93,
-      "breakout_side": -1.0,
-      "fakeout_side": 1.0,
-      "round_trip_cost": 0.0012
-    }
-  ],
+  "pending": [],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
@@ -829,12 +815,31 @@
       "breakout_paper_equity": 99.95961717338984,
       "fakeout_net_return_pct": 2.1106855277475445,
       "fakeout_paper_equity": 99.53303130389025
+    },
+    {
+      "id": "LTCUSDT:1797409931",
+      "symbol": "LTCUSDT",
+      "venue": "Bybit",
+      "ts": 1797409931.686,
+      "due_ts": 1797413531.686,
+      "compression_ratio": 0.4461261005405992,
+      "breakout_move_pct": -0.8278145695364225,
+      "entry": 41.93,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "exit": 40.67,
+      "exit_ts": 1797447030.285,
+      "breakout_net_return_pct": 2.885008347245408,
+      "breakout_paper_equity": 100.1038093383562,
+      "fakeout_net_return_pct": -3.125008347245408,
+      "fakeout_paper_equity": 99.37751052706462
     }
   ],
-  "breakout_equity": 99.95961717338984,
+  "breakout_equity": 100.1038093383562,
   "breakout_peak": 100.52543471360197,
   "breakout_max_dd_pct": -0.5628600779734483,
-  "fakeout_equity": 99.53303130389025,
+  "fakeout_equity": 99.37751052706462,
   "fakeout_peak": 100.05081115577917,
   "fakeout_max_dd_pct": -0.9814193603210897,
   "last_new_events": 0
