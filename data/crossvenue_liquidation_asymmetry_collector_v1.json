@@ -1,255 +1,12 @@
 {
   "version": "CROSSVENUE_LIQUIDATION_ASYMMETRY_COLLECTOR_V2_WS_CONTEXT",
   "started_at": 1790832319.6268837,
-  "bybit_events": 32622,
-  "bybit_notional_usdt": 235086853.3201791,
-  "context_count": 82533,
-  "last_event_at": 1797744664.782861,
-  "last_context_at": 1797745364.6514347,
+  "bybit_events": 32649,
+  "bybit_notional_usdt": 235129272.268709,
+  "context_count": 83241,
+  "last_event_at": 1797766621.414707,
+  "last_context_at": 1797766917.1583374,
   "recent": [
-    {
-      "event_time": 1797714535342,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47362.5,
-      "qty": 0.5,
-      "notional_usdt": 23681.25
-    },
-    {
-      "event_time": 1797714535361,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47332.1,
-      "qty": 0.004,
-      "notional_usdt": 189.3284
-    },
-    {
-      "event_time": 1797714535388,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47356.7,
-      "qty": 0.018,
-      "notional_usdt": 852.4205999999999
-    },
-    {
-      "event_time": 1797714535388,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47398.5,
-      "qty": 0.07,
-      "notional_usdt": 3317.8950000000004
-    },
-    {
-      "event_time": 1797714535461,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47329.3,
-      "qty": 0.009,
-      "notional_usdt": 425.9637
-    },
-    {
-      "event_time": 1797714535540,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47384.2,
-      "qty": 0.312,
-      "notional_usdt": 14783.8704
-    },
-    {
-      "event_time": 1797714535553,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47384.7,
-      "qty": 0.194,
-      "notional_usdt": 9192.6318
-    },
-    {
-      "event_time": 1797714535612,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47395.4,
-      "qty": 0.03,
-      "notional_usdt": 1421.862
-    },
-    {
-      "event_time": 1797714535663,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47375.4,
-      "qty": 0.002,
-      "notional_usdt": 94.7508
-    },
-    {
-      "event_time": 1797714535749,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47327.7,
-      "qty": 0.001,
-      "notional_usdt": 47.3277
-    },
-    {
-      "event_time": 1797714535548,
-      "symbol": "XRPUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 0.7975,
-      "qty": 379.8,
-      "notional_usdt": 302.89050000000003
-    },
-    {
-      "event_time": 1797714535817,
-      "symbol": "ETHUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 1565.42,
-      "qty": 0.62,
-      "notional_usdt": 970.5604000000001
-    },
-    {
-      "event_time": 1797714535926,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47375.3,
-      "qty": 2.182,
-      "notional_usdt": 103372.90460000001
-    },
-    {
-      "event_time": 1797714535932,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47376.5,
-      "qty": 0.029,
-      "notional_usdt": 1373.9185
-    },
-    {
-      "event_time": 1797714536612,
-      "symbol": "ETHUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 1566.48,
-      "qty": 1.94,
-      "notional_usdt": 3038.9712
-    },
-    {
-      "event_time": 1797714537908,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47408.2,
-      "qty": 0.02,
-      "notional_usdt": 948.164
-    },
-    {
-      "event_time": 1797714538573,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47409.3,
-      "qty": 0.004,
-      "notional_usdt": 189.6372
-    },
-    {
-      "event_time": 1797714538697,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47406.4,
-      "qty": 0.18,
-      "notional_usdt": 8533.152
-    },
-    {
-      "event_time": 1797714546145,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47429.3,
-      "qty": 0.144,
-      "notional_usdt": 6829.8192
-    },
-    {
-      "event_time": 1797714546281,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47422.4,
-      "qty": 0.01,
-      "notional_usdt": 474.22400000000005
-    },
-    {
-      "event_time": 1797714546337,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47415.4,
-      "qty": 0.06,
-      "notional_usdt": 2844.924
-    },
-    {
-      "event_time": 1797714546381,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47429.2,
-      "qty": 0.002,
-      "notional_usdt": 94.8584
-    },
-    {
-      "event_time": 1797714546617,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47430.0,
-      "qty": 0.008,
-      "notional_usdt": 379.44
-    },
-    {
-      "event_time": 1797714546686,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47431.1,
-      "qty": 0.039,
-      "notional_usdt": 1849.8129
-    },
-    {
-      "event_time": 1797714546687,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47417.5,
-      "qty": 1.28,
-      "notional_usdt": 60694.4
-    },
-    {
-      "event_time": 1797714546738,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47415.6,
-      "qty": 0.002,
-      "notional_usdt": 94.8312
-    },
-    {
-      "event_time": 1797714546968,
-      "symbol": "BTCUSDT",
-      "position_side": "Sell",
-      "pressure_side": "BUY",
-      "price": 47429.0,
-      "qty": 0.015,
-      "notional_usdt": 711.435
-    },
     {
       "event_time": 1797714547970,
       "symbol": "BTCUSDT",
@@ -906,156 +663,399 @@
       "price": 1533.18,
       "qty": 3.76,
       "notional_usdt": 5764.7568
+    },
+    {
+      "event_time": 1797763501687,
+      "symbol": "ETHUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 1545.56,
+      "qty": 7.23,
+      "notional_usdt": 11174.3988
+    },
+    {
+      "event_time": 1797763871634,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46524.8,
+      "qty": 0.001,
+      "notional_usdt": 46.524800000000006
+    },
+    {
+      "event_time": 1797763883328,
+      "symbol": "BTCUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 46229.2,
+      "qty": 0.004,
+      "notional_usdt": 184.9168
+    },
+    {
+      "event_time": 1797763896601,
+      "symbol": "XRPUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 0.7806,
+      "qty": 100.0,
+      "notional_usdt": 78.06
+    },
+    {
+      "event_time": 1797764160968,
+      "symbol": "DOGEUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 0.04945,
+      "qty": 14371.0,
+      "notional_usdt": 710.64595
+    },
+    {
+      "event_time": 1797764163207,
+      "symbol": "ETHUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 1541.52,
+      "qty": 1.0,
+      "notional_usdt": 1541.52
+    },
+    {
+      "event_time": 1797764225504,
+      "symbol": "DOGEUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 0.04941,
+      "qty": 423.0,
+      "notional_usdt": 20.90043
+    },
+    {
+      "event_time": 1797764497794,
+      "symbol": "ETHUSDT",
+      "position_side": "Buy",
+      "pressure_side": "SELL",
+      "price": 1538.93,
+      "qty": 0.06,
+      "notional_usdt": 92.3358
+    },
+    {
+      "event_time": 1797765375268,
+      "symbol": "DOGEUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 0.05045,
+      "qty": 12111.0,
+      "notional_usdt": 610.99995
+    },
+    {
+      "event_time": 1797765405965,
+      "symbol": "SOLUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 60.13,
+      "qty": 5.0,
+      "notional_usdt": 300.65000000000003
+    },
+    {
+      "event_time": 1797765452399,
+      "symbol": "SOLUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 60.14,
+      "qty": 6.5,
+      "notional_usdt": 390.91
+    },
+    {
+      "event_time": 1797765785314,
+      "symbol": "ETHUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 1552.68,
+      "qty": 0.2,
+      "notional_usdt": 310.53600000000006
+    },
+    {
+      "event_time": 1797765787698,
+      "symbol": "SOLUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 60.21,
+      "qty": 1.7,
+      "notional_usdt": 102.357
+    },
+    {
+      "event_time": 1797765788120,
+      "symbol": "SOLUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 60.21,
+      "qty": 140.7,
+      "notional_usdt": 8471.546999999999
+    },
+    {
+      "event_time": 1797765789031,
+      "symbol": "SOLUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 60.22,
+      "qty": 0.3,
+      "notional_usdt": 18.066
+    },
+    {
+      "event_time": 1797765794644,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46607.9,
+      "qty": 0.001,
+      "notional_usdt": 46.6079
+    },
+    {
+      "event_time": 1797765794993,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46604.1,
+      "qty": 0.012,
+      "notional_usdt": 559.2492
+    },
+    {
+      "event_time": 1797765835449,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46626.3,
+      "qty": 0.008,
+      "notional_usdt": 373.0104
+    },
+    {
+      "event_time": 1797765977504,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46632.6,
+      "qty": 0.029,
+      "notional_usdt": 1352.3454
+    },
+    {
+      "event_time": 1797765990772,
+      "symbol": "ETHUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 1556.26,
+      "qty": 0.48,
+      "notional_usdt": 747.0047999999999
+    },
+    {
+      "event_time": 1797765991556,
+      "symbol": "ETHUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 1556.26,
+      "qty": 0.05,
+      "notional_usdt": 77.813
+    },
+    {
+      "event_time": 1797765992570,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46654.9,
+      "qty": 0.084,
+      "notional_usdt": 3919.0116000000003
+    },
+    {
+      "event_time": 1797765993762,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46670.3,
+      "qty": 0.003,
+      "notional_usdt": 140.01090000000002
+    },
+    {
+      "event_time": 1797765994819,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46671.8,
+      "qty": 0.02,
+      "notional_usdt": 933.436
+    },
+    {
+      "event_time": 1797765995469,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46674.5,
+      "qty": 0.001,
+      "notional_usdt": 46.6745
+    },
+    {
+      "event_time": 1797766616907,
+      "symbol": "ETHUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 1557.38,
+      "qty": 6.32,
+      "notional_usdt": 9842.6416
+    },
+    {
+      "event_time": 1797766621214,
+      "symbol": "BTCUSDT",
+      "position_side": "Sell",
+      "pressure_side": "BUY",
+      "price": 46682.1,
+      "qty": 0.007,
+      "notional_usdt": 326.7747
     }
   ],
   "last_context": [
     {
-      "ts": 1797745332.244,
+      "ts": 1797766881.544,
       "symbol": "BTCUSDT",
       "venue": "Bybit",
-      "open_interest": 65497.58,
-      "mark_price": 46368.3,
-      "index_price": 46388.24,
-      "funding_rate": 9.924e-05,
-      "next_funding_time": 1797753600000,
+      "open_interest": 65886.439,
+      "mark_price": 46506.7,
+      "index_price": 46529.5,
+      "funding_rate": 5.273e-05,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745332.309,
-      "symbol": "ETHUSDT",
-      "venue": "Bybit",
-      "open_interest": 845616.01,
-      "mark_price": 1542.74,
-      "index_price": 1543.45,
-      "funding_rate": 8.645e-05,
-      "next_funding_time": 1797753600000,
-      "funding_interval_hours": 8.0,
-      "source": "BYBIT_LINEAR_WS"
-    },
-    {
-      "ts": 1797745334.675,
-      "symbol": "XRPUSDT",
-      "venue": "Bybit",
-      "open_interest": 180223090.9,
-      "mark_price": 0.7803,
-      "index_price": 0.7805,
-      "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
-      "funding_interval_hours": 8.0,
-      "source": "BYBIT_LINEAR_WS"
-    },
-    {
-      "ts": 1797745335.283,
+      "ts": 1797766883.583,
       "symbol": "DOGEUSDT",
       "venue": "Bybit",
-      "open_interest": 1103108528.0,
-      "mark_price": 0.04935,
-      "index_price": 0.04938,
+      "open_interest": 1104632170.0,
+      "mark_price": 0.04996,
+      "index_price": 0.04999,
       "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745335.807,
+      "ts": 1797766883.61,
+      "symbol": "ETHUSDT",
+      "venue": "Bybit",
+      "open_interest": 852333.63,
+      "mark_price": 1551.49,
+      "index_price": 1552.11,
+      "funding_rate": 5.802e-05,
+      "next_funding_time": 1797782400000,
+      "funding_interval_hours": 8.0,
+      "source": "BYBIT_LINEAR_WS"
+    },
+    {
+      "ts": 1797766885.575,
+      "symbol": "XRPUSDT",
+      "venue": "Bybit",
+      "open_interest": 183688611.0,
+      "mark_price": 0.7839,
+      "index_price": 0.7842,
+      "funding_rate": 0.0001,
+      "next_funding_time": 1797782400000,
+      "funding_interval_hours": 8.0,
+      "source": "BYBIT_LINEAR_WS"
+    },
+    {
+      "ts": 1797766886.706,
       "symbol": "SOLUSDT",
       "venue": "Bybit",
-      "open_interest": 6129545.4,
-      "mark_price": 59.228,
-      "index_price": 59.248,
+      "open_interest": 6161980.3,
+      "mark_price": 59.871,
+      "index_price": 59.898,
       "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745339.482,
-      "symbol": "ADAUSDT",
-      "venue": "Bybit",
-      "open_interest": 300542296.0,
-      "mark_price": 0.131,
-      "index_price": 0.131,
-      "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
-      "funding_interval_hours": 8.0,
-      "source": "BYBIT_LINEAR_WS"
-    },
-    {
-      "ts": 1797745345.974,
+      "ts": 1797766892.574,
       "symbol": "SUIUSDT",
       "venue": "Bybit",
-      "open_interest": 69955020.0,
-      "mark_price": 0.5929,
-      "index_price": 0.59289,
+      "open_interest": 70871690.0,
+      "mark_price": 0.59463,
+      "index_price": 0.59472,
       "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745351.007,
+      "ts": 1797766893.083,
+      "symbol": "ADAUSDT",
+      "venue": "Bybit",
+      "open_interest": 296984850.0,
+      "mark_price": 0.1324,
+      "index_price": 0.1324,
+      "funding_rate": 0.0001,
+      "next_funding_time": 1797782400000,
+      "funding_interval_hours": 8.0,
+      "source": "BYBIT_LINEAR_WS"
+    },
+    {
+      "ts": 1797766893.607,
       "symbol": "BNBUSDT",
       "venue": "Bybit",
-      "open_interest": 192750.02,
-      "mark_price": 449.29,
-      "index_price": 449.53,
+      "open_interest": 193243.92,
+      "mark_price": 451.05,
+      "index_price": 451.3,
       "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745352.285,
-      "symbol": "LTCUSDT",
-      "venue": "Bybit",
-      "open_interest": 1011285.9,
-      "mark_price": 42.4,
-      "index_price": 42.41,
-      "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
-      "funding_interval_hours": 8.0,
-      "source": "BYBIT_LINEAR_WS"
-    },
-    {
-      "ts": 1797745354.677,
-      "symbol": "LINKUSDT",
-      "venue": "Bybit",
-      "open_interest": 5094685.2,
-      "mark_price": 7.838,
-      "index_price": 7.841,
-      "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
-      "funding_interval_hours": 8.0,
-      "source": "BYBIT_LINEAR_WS"
-    },
-    {
-      "ts": 1797745355.683,
+      "ts": 1797766899.283,
       "symbol": "AVAXUSDT",
       "venue": "Bybit",
-      "open_interest": 5784671.4,
-      "mark_price": 6.002,
-      "index_price": 6.006,
-      "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "open_interest": 5878310.0,
+      "mark_price": 6.036,
+      "index_price": 6.04,
+      "funding_rate": 8.926e-05,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     },
     {
-      "ts": 1797745364.575,
+      "ts": 1797766904.075,
       "symbol": "AAVEUSDT",
       "venue": "Bybit",
-      "open_interest": 318520.98,
-      "mark_price": 95.29,
-      "index_price": 95.34,
+      "open_interest": 319166.0,
+      "mark_price": 95.84,
+      "index_price": 95.91,
+      "funding_rate": -4.747e-05,
+      "next_funding_time": 1797782400000,
+      "funding_interval_hours": 8.0,
+      "source": "BYBIT_LINEAR_WS"
+    },
+    {
+      "ts": 1797766908.277,
+      "symbol": "LINKUSDT",
+      "venue": "Bybit",
+      "open_interest": 5141653.0,
+      "mark_price": 7.914,
+      "index_price": 7.92,
+      "funding_rate": 8.944e-05,
+      "next_funding_time": 1797782400000,
+      "funding_interval_hours": 8.0,
+      "source": "BYBIT_LINEAR_WS"
+    },
+    {
+      "ts": 1797766917.086,
+      "symbol": "LTCUSDT",
+      "venue": "Bybit",
+      "open_interest": 1023896.9,
+      "mark_price": 42.84,
+      "index_price": 42.87,
       "funding_rate": 0.0001,
-      "next_funding_time": 1797753600000,
+      "next_funding_time": 1797782400000,
       "funding_interval_hours": 8.0,
       "source": "BYBIT_LINEAR_WS"
     }
   ],
-  "ws_reconnects": 130,
-  "ticker_messages": 25913449,
+  "ws_reconnects": 131,
+  "ticker_messages": 26103319,
   "last_error": "WS: no close frame received or sent",
   "last_error_ts": 1797594572.700614
 }
