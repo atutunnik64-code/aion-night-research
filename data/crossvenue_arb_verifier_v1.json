@@ -14908,6 +14908,33 @@
         "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2"
       ],
       "live_eligible": false
+    },
+    "PHA:KuCoin>Bitget": {
+      "verified_at": 1797832623.6983635,
+      "signature": "PHA:KuCoin>Bitget",
+      "base": "PHA",
+      "buy_venue": "KuCoin",
+      "sell_venue": "Bitget",
+      "method": "CONTRACT_ADDRESS_MATCH",
+      "repeat_hits": 1,
+      "repeat_span_sec": 0.0,
+      "venue_consensus_count": 4,
+      "buy_quote_volume": 27976.67207942,
+      "sell_quote_volume": 156928.2907888,
+      "gross_depth_pct": 2.688265824817515,
+      "execution_net_pct": 2.485577558992703,
+      "conservative_net_pct": 2.335577558992703,
+      "paper_edge_quote": 0.6213943897481757,
+      "buy_addresses": [
+        "0x6c5ba91642f10282b576d91922ae6448c9d52f4e"
+      ],
+      "sell_addresses": [
+        "0x6c5ba91642f10282b576d91922ae6448c9d52f4e"
+      ],
+      "common_addresses": [
+        "0x6c5ba91642f10282b576d91922ae6448c9d52f4e"
+      ],
+      "live_eligible": false
     }
   },
   "rejected": {
@@ -16704,7 +16731,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "SNEK:Gate>Bitget": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "SNEK:Gate>Bitget",
       "base": "SNEK",
       "buy_venue": "Gate",
@@ -16848,14 +16875,14 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "AI:OKX>Gate": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "AI:OKX>Gate",
       "base": "AI",
       "buy_venue": "OKX",
       "sell_venue": "Gate",
       "method": null,
-      "repeat_hits": 8,
-      "repeat_span_sec": 157178.93155264854,
+      "repeat_hits": 6,
+      "repeat_span_sec": 155918.63583683968,
       "venue_consensus_count": 0,
       "buy_quote_volume": 229063.207547,
       "sell_quote_volume": 15962.5809159,
@@ -17481,7 +17508,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "HMSTR:KuCoin>OKX": {
-      "verified_at": 1797796925.6925488,
+      "verified_at": 1797833618.0794127,
       "signature": "HMSTR:KuCoin>OKX",
       "base": "HMSTR",
       "buy_venue": "KuCoin",
@@ -17489,9 +17516,9 @@
       "method": null,
       "repeat_hits": 1,
       "repeat_span_sec": 0.0,
-      "venue_consensus_count": 3,
-      "buy_quote_volume": 39304.2897544,
-      "sell_quote_volume": 11279.82605442,
+      "venue_consensus_count": 0,
+      "buy_quote_volume": 214409.820716,
+      "sell_quote_volume": 48443.22557067,
       "gross_depth_pct": 2.547770700636942,
       "execution_net_pct": 2.3452229299363085,
       "conservative_net_pct": 2.1952229299363086,
@@ -17760,7 +17787,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "CTC:OKX>Bitget": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "CTC:OKX>Bitget",
       "base": "CTC",
       "buy_venue": "OKX",
@@ -18302,7 +18329,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "CORE:OKX>Bitget": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "CORE:OKX>Bitget",
       "base": "CORE",
       "buy_venue": "OKX",
@@ -18311,8 +18338,8 @@
       "repeat_hits": 1,
       "repeat_span_sec": 0.0,
       "venue_consensus_count": 3,
-      "buy_quote_volume": 162136.15510417,
-      "sell_quote_volume": 10612.323013,
+      "buy_quote_volume": 153390.95498105,
+      "sell_quote_volume": 10998.1671034,
       "gross_depth_pct": 5.111003041188433,
       "execution_net_pct": 4.905892038147237,
       "conservative_net_pct": 4.755892038147237,
@@ -18928,7 +18955,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "LAT:Bitget>KuCoin": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "LAT:Bitget>KuCoin",
       "base": "LAT",
       "buy_venue": "Bitget",
@@ -19094,7 +19121,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "XCH:KuCoin>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "XCH:KuCoin>OKX",
       "base": "XCH",
       "buy_venue": "KuCoin",
@@ -19103,8 +19130,8 @@
       "repeat_hits": 6,
       "repeat_span_sec": 649.3905200958252,
       "venue_consensus_count": 3,
-      "buy_quote_volume": 15703.9082832,
-      "sell_quote_volume": 201891.213568996,
+      "buy_quote_volume": 16056.3168236,
+      "sell_quote_volume": 194603.4324086239,
       "gross_depth_pct": 3.0311654064502758,
       "execution_net_pct": 2.828134241043834,
       "conservative_net_pct": 2.6781342410438342,
@@ -19792,7 +19819,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "VERONA:Bitget>KuCoin": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "VERONA:Bitget>KuCoin",
       "base": "VERONA",
       "buy_venue": "Bitget",
@@ -20068,21 +20095,21 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "ONE:Gate>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "ONE:Gate>OKX",
       "base": "ONE",
       "buy_venue": "Gate",
       "sell_venue": "OKX",
       "method": null,
-      "repeat_hits": 285,
-      "repeat_span_sec": 2050823.1081633568,
+      "repeat_hits": 286,
+      "repeat_span_sec": 2364865.5704700947,
       "venue_consensus_count": 0,
-      "buy_quote_volume": 40010.1992092,
-      "sell_quote_volume": 37504.987974313415,
-      "gross_depth_pct": 2.5502396145292705,
-      "execution_net_pct": 2.3476893749147454,
-      "conservative_net_pct": 2.1976893749147455,
-      "paper_edge_quote": 0.5869223437286863,
+      "buy_quote_volume": 84242.3670642,
+      "sell_quote_volume": 23232.08522435538,
+      "gross_depth_pct": 2.844223252336442,
+      "execution_net_pct": 2.6413790290841117,
+      "conservative_net_pct": 2.491379029084112,
+      "paper_edge_quote": 0.6603447572710279,
       "buy_addresses": [
         "0xff74317e948695297acb79cb2de06111f5cc16b3"
       ],
@@ -20092,7 +20119,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "INIT:Bitget>Gate": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "INIT:Bitget>Gate",
       "base": "INIT",
       "buy_venue": "Bitget",
@@ -20160,7 +20187,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "LUNC:Bitget>KuCoin": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "LUNC:Bitget>KuCoin",
       "base": "LUNC",
       "buy_venue": "Bitget",
@@ -20169,8 +20196,8 @@
       "repeat_hits": 31,
       "repeat_span_sec": 1720.6435279846191,
       "venue_consensus_count": 3,
-      "buy_quote_volume": 184646.80061566,
-      "sell_quote_volume": 116664.33170551006,
+      "buy_quote_volume": 191658.75648836,
+      "sell_quote_volume": 123223.50291202124,
       "gross_depth_pct": 2.5849957853329553,
       "execution_net_pct": 2.382410789547631,
       "conservative_net_pct": 2.232410789547631,
@@ -20230,7 +20257,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "PHA:KuCoin>OKX": {
-      "verified_at": 1795610658.8837209,
+      "verified_at": 1797833618.0794127,
       "signature": "PHA:KuCoin>OKX",
       "base": "PHA",
       "buy_venue": "KuCoin",
@@ -20239,12 +20266,12 @@
       "repeat_hits": 1,
       "repeat_span_sec": 0.0,
       "venue_consensus_count": 4,
-      "buy_quote_volume": 24159.236991,
-      "sell_quote_volume": 75108.97136635151,
-      "gross_depth_pct": 0.3494623655914131,
-      "execution_net_pct": 0.14911290322582965,
-      "conservative_net_pct": -0.0008870967741703706,
-      "paper_edge_quote": 0.03727822580645741,
+      "buy_quote_volume": 27988.28207942,
+      "sell_quote_volume": 619137.3375220936,
+      "gross_depth_pct": 2.7737226277372073,
+      "execution_net_pct": 2.570948905109477,
+      "conservative_net_pct": 2.4209489051094772,
+      "paper_edge_quote": 0.6427372262773693,
       "buy_addresses": [
         "0x6c5ba91642f10282b576d91922ae6448c9d52f4e"
       ],
@@ -20324,7 +20351,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "INIT:KuCoin>Gate": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "INIT:KuCoin>Gate",
       "base": "INIT",
       "buy_venue": "KuCoin",
@@ -20583,7 +20610,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "MOVE:Bybit>Gate": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "MOVE:Bybit>Gate",
       "base": "MOVE",
       "buy_venue": "Bybit",
@@ -20845,7 +20872,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "BLUR:Gate>Bybit": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "BLUR:Gate>Bybit",
       "base": "BLUR",
       "buy_venue": "Gate",
@@ -20869,7 +20896,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "BLUR:Gate>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "BLUR:Gate>OKX",
       "base": "BLUR",
       "buy_venue": "Gate",
@@ -21154,7 +21181,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "ACE:KuCoin>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "ACE:KuCoin>OKX",
       "base": "ACE",
       "buy_venue": "KuCoin",
@@ -21820,7 +21847,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "VERONA:Bitget>Gate": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "VERONA:Bitget>Gate",
       "base": "VERONA",
       "buy_venue": "Bitget",
@@ -21978,7 +22005,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "STRN:KuCoin>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "STRN:KuCoin>OKX",
       "base": "STRN",
       "buy_venue": "KuCoin",
@@ -21987,8 +22014,8 @@
       "repeat_hits": 9,
       "repeat_span_sec": 53265.64334201813,
       "venue_consensus_count": 3,
-      "buy_quote_volume": 8536654.772934,
-      "sell_quote_volume": 852639.032956,
+      "buy_quote_volume": 8645586.127896,
+      "sell_quote_volume": 785639.54385,
       "gross_depth_pct": 2.737752161383278,
       "execution_net_pct": 2.5350144092218865,
       "conservative_net_pct": 2.3850144092218866,
@@ -22052,7 +22079,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "ZETA:OKX>Bitget": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797832592.51609,
       "signature": "ZETA:OKX>Bitget",
       "base": "ZETA",
       "buy_venue": "OKX",
@@ -22061,8 +22088,8 @@
       "repeat_hits": 1,
       "repeat_span_sec": 0.0,
       "venue_consensus_count": 4,
-      "buy_quote_volume": 260281.83589213,
-      "sell_quote_volume": 74405.4565305,
+      "buy_quote_volume": 312851.04337715,
+      "sell_quote_volume": 90461.1943929,
       "gross_depth_pct": 2.523846228351534,
       "execution_net_pct": 2.3213223821231788,
       "conservative_net_pct": 2.171322382123179,
@@ -22076,7 +22103,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "ZETA:KuCoin>Bybit": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797831407.5042784,
       "signature": "ZETA:KuCoin>Bybit",
       "base": "ZETA",
       "buy_venue": "KuCoin",
@@ -22084,9 +22111,9 @@
       "method": null,
       "repeat_hits": 2,
       "repeat_span_sec": 40.71683883666992,
-      "venue_consensus_count": 4,
-      "buy_quote_volume": 306138.167892,
-      "sell_quote_volume": 131962.5508929,
+      "venue_consensus_count": 5,
+      "buy_quote_volume": 16057.008728,
+      "sell_quote_volume": 162074.3272553,
       "gross_depth_pct": 3.06020247595411,
       "execution_net_pct": 2.8571422734781455,
       "conservative_net_pct": 2.7071422734781456,
@@ -22101,7 +22128,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "ZETA:Gate>Bybit": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "ZETA:Gate>Bybit",
       "base": "ZETA",
       "buy_venue": "Gate",
@@ -22110,8 +22137,8 @@
       "repeat_hits": 1,
       "repeat_span_sec": 0.0,
       "venue_consensus_count": 4,
-      "buy_quote_volume": 57225.0746718,
-      "sell_quote_volume": 131962.5508929,
+      "buy_quote_volume": 49582.6954089,
+      "sell_quote_volume": 165114.2135182,
       "gross_depth_pct": 2.6084700117031234,
       "execution_net_pct": 2.405861541691416,
       "conservative_net_pct": 2.255861541691416,
@@ -22125,7 +22152,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "GMT:Bybit>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "GMT:Bybit>OKX",
       "base": "GMT",
       "buy_venue": "Bybit",
@@ -22171,7 +22198,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "GMT:KuCoin>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "GMT:KuCoin>OKX",
       "base": "GMT",
       "buy_venue": "KuCoin",
@@ -22292,7 +22319,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "PNUT:Bybit>OKX": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "PNUT:Bybit>OKX",
       "base": "PNUT",
       "buy_venue": "Bybit",
@@ -22314,7 +22341,7 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     },
     "PNUT:Gate>Bybit": {
-      "verified_at": 1797812397.0248625,
+      "verified_at": 1797833618.0794127,
       "signature": "PNUT:Gate>Bybit",
       "base": "PNUT",
       "buy_venue": "Gate",
@@ -22338,10 +22365,10 @@
       "reason": "NEEDS_MORE_IDENTITY_OR_REPEAT_EVIDENCE"
     }
   },
-  "scan_count": 14135,
-  "last_scan_ts": 1797812397.0248625,
+  "scan_count": 14250,
+  "last_scan_ts": 1797833618.0794127,
   "last_processed": 24,
   "last_new_verified": 0,
   "last_new_rejected": 0,
-  "candidate_signature_count": 216
+  "candidate_signature_count": 204
 }
