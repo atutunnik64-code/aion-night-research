@@ -1,9 +1,9 @@
 {
   "version": "FUNDING_RESET_BYBIT_V1",
   "rule_frozen_at": 1790832884.3532043,
-  "last_processed_ts": 1797833623.707,
+  "last_processed_ts": 1797868404.577,
   "last_event_nft": {
-    "XRPUSDT": 1797811200000,
+    "XRPUSDT": 1797840000000,
     "DOGEUSDT": 1797782400000,
     "LINKUSDT": 1797811200000,
     "SUIUSDT": 1797811200000,
@@ -16,7 +16,21 @@
     "AVAXUSDT": 1797753600000,
     "BNBUSDT": 1797782400000
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "XRPUSDT:1797840000000",
+      "symbol": "XRPUSDT",
+      "ts": 1797864907.675,
+      "funding_time_ms": 1797840000000,
+      "pre_funding_rate": 0.0001,
+      "entry": 0.7491,
+      "due_ts": 1797868507.675,
+      "revert_side": -1.0,
+      "continue_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    }
+  ],
   "resolved": [
     {
       "id": "XRPUSDT:1790899200000",
