@@ -1,22 +1,83 @@
 {
   "version": "BYBIT_PRICE_SHOCK_V1",
   "rule_frozen_at": 1790835156.6301072,
-  "last_processed_ts": 1797895730.585,
+  "last_processed_ts": 1797914788.982,
   "last_event_ts": {
-    "DOGEUSDT": 1797864908.683,
+    "DOGEUSDT": 1797911532.883,
     "ADAUSDT": 1797864908.582,
     "LINKUSDT": 1797864907.376,
     "AVAXUSDT": 1797864908.483,
     "SUIUSDT": 1797864909.273,
-    "AAVEUSDT": 1797864907.675,
-    "BTCUSDT": 1797864909.144,
+    "AAVEUSDT": 1797911352.475,
+    "BTCUSDT": 1797911291.145,
     "SOLUSDT": 1797864908.006,
     "XRPUSDT": 1797864907.675,
     "LTCUSDT": 1797864908.385,
-    "ETHUSDT": 1797864907.809,
-    "BNBUSDT": 1797864908.007
+    "ETHUSDT": 1797911291.809,
+    "BNBUSDT": 1797911292.007
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "BTCUSDT:1797911291",
+      "symbol": "BTCUSDT",
+      "venue": "Bybit",
+      "ts": 1797911291.145,
+      "due_ts": 1797914891.145,
+      "move_15m_pct": 1.799963052569975,
+      "entry": 45737.4,
+      "continuation_side": 1.0,
+      "reversal_side": -1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "ETHUSDT:1797911291",
+      "symbol": "ETHUSDT",
+      "venue": "Bybit",
+      "ts": 1797911291.809,
+      "due_ts": 1797914891.809,
+      "move_15m_pct": 1.6148087140262835,
+      "entry": 1505.21,
+      "continuation_side": 1.0,
+      "reversal_side": -1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "BNBUSDT:1797911292",
+      "symbol": "BNBUSDT",
+      "venue": "Bybit",
+      "ts": 1797911292.007,
+      "due_ts": 1797914892.007,
+      "move_15m_pct": 1.2143911020315423,
+      "entry": 445.9,
+      "continuation_side": 1.0,
+      "reversal_side": -1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "AAVEUSDT:1797911352",
+      "symbol": "AAVEUSDT",
+      "venue": "Bybit",
+      "ts": 1797911352.475,
+      "due_ts": 1797914952.475,
+      "move_15m_pct": 1.4826120135179366,
+      "entry": 93.09,
+      "continuation_side": 1.0,
+      "reversal_side": -1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "DOGEUSDT:1797911532",
+      "symbol": "DOGEUSDT",
+      "venue": "Bybit",
+      "ts": 1797911532.883,
+      "due_ts": 1797915132.883,
+      "move_15m_pct": 1.0919781604367795,
+      "entry": 0.04814,
+      "continuation_side": 1.0,
+      "reversal_side": -1.0,
+      "round_trip_cost": 0.0012
+    }
+  ],
   "resolved": [
     {
       "id": "DOGEUSDT:1790891131",
