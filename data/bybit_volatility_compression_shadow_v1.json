@@ -1,22 +1,75 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1797988739.785,
+  "last_processed_ts": 1798040697.985,
   "last_event_ts": {
-    "AAVEUSDT": 1795708389.868,
+    "AAVEUSDT": 1798039125.375,
     "AVAXUSDT": 1797553331.583,
     "LTCUSDT": 1797409931.686,
     "SUIUSDT": 1797641795.474,
     "ADAUSDT": 1796514871.717,
-    "SOLUSDT": 1797641311.407,
+    "SOLUSDT": 1798038941.307,
     "DOGEUSDT": 1797641554.983,
     "LINKUSDT": 1795708210.45,
     "ETHUSDT": 1797641371.509,
     "XRPUSDT": 1796493420.97,
-    "BNBUSDT": 1797553033.707,
-    "BTCUSDT": 1797553033.744
+    "BNBUSDT": 1798038947.007,
+    "BTCUSDT": 1798038941.344
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "BTCUSDT:1798038941",
+      "symbol": "BTCUSDT",
+      "venue": "Bybit",
+      "ts": 1798038941.344,
+      "due_ts": 1798042541.344,
+      "compression_ratio": 0.4292560639325215,
+      "breakout_move_pct": -0.9521513851588503,
+      "entry": 46432.74,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "SOLUSDT:1798038941",
+      "symbol": "SOLUSDT",
+      "venue": "Bybit",
+      "ts": 1798038941.307,
+      "due_ts": 1798042541.307,
+      "compression_ratio": 0.44963861895044926,
+      "breakout_move_pct": -0.9452567154029201,
+      "entry": 58.264,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "BNBUSDT:1798038947",
+      "symbol": "BNBUSDT",
+      "venue": "Bybit",
+      "ts": 1798038947.007,
+      "due_ts": 1798042547.007,
+      "compression_ratio": 0.3997560045748191,
+      "breakout_move_pct": -0.6201929489174418,
+      "entry": 447.07,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    },
+    {
+      "id": "AAVEUSDT:1798039125",
+      "symbol": "AAVEUSDT",
+      "venue": "Bybit",
+      "ts": 1798039125.375,
+      "due_ts": 1798042725.375,
+      "compression_ratio": 0.4091498971893462,
+      "breakout_move_pct": -0.4024594745667964,
+      "entry": 89.09,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012
+    }
+  ],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
