@@ -1,6 +1,6 @@
 {
   "version": "EVIDENCE_DASHBOARD_V5_CAPITAL_BOOKS",
-  "generated_at": 1798040720.0250218,
+  "generated_at": 1798061571.8915918,
   "paper_only": true,
   "live_enabled": false,
   "portfolio_metrics": {
@@ -250,25 +250,25 @@
     },
     "classic_spot_arb_100usdt": {
       "starting_capital_quote": 100.0,
-      "realized_equity_quote": 2347.6496281091017,
-      "realized_pnl_quote": 2247.6496281091017,
-      "realized_return_pct": 2247.6496281091017,
+      "realized_equity_quote": 2374.547507907114,
+      "realized_pnl_quote": 2274.547507907114,
+      "realized_return_pct": 2274.547507907114,
       "trade_count": 3000,
-      "bybit_trade_count": 445,
-      "locked_capital_quote": 500.0,
+      "bybit_trade_count": 430,
+      "locked_capital_quote": 1000.0,
       "metric_type": "CAPITAL_NORMALIZED_MODELED_CONSERVATIVE_PAPER_EDGE",
       "interpretation": "SNAPSHOT_VWAP_EDGE_AFTER_FEES_AND_RESERVE_NOT_EXCHANGE_REALIZED_PNL"
     },
     "classic_spot_arb_strict_100usdt": {
       "starting_capital_quote": 100.0,
-      "paper_equity_quote": 974.0073411007728,
-      "paper_pnl_quote": 874.0073411007728,
-      "paper_return_pct": 874.0073411007728,
+      "paper_equity_quote": 987.6944076053093,
+      "paper_pnl_quote": 887.6944076053093,
+      "paper_return_pct": 887.6944076053093,
       "trade_count": 3000,
       "bybit_trade_count": 64,
-      "locked_capital_quote": 200.0,
-      "skipped_identity": 32752,
-      "skipped_base_concentration": 2778,
+      "locked_capital_quote": 300.0,
+      "skipped_identity": 33232,
+      "skipped_base_concentration": 2801,
       "metric_type": "FUTURE_ONLY_STRICT_IDENTITY_CAPITAL_NORMALIZED_PAPER"
     },
     "perp_funding_100usdt": {
@@ -291,27 +291,27 @@
       "metric_type": "CAPITAL_NORMALIZED_REALIZED"
     },
     "perp_funding_spread": {
-      "closed_pnl_quote": -9751.856923989177,
+      "closed_pnl_quote": -10095.393359597045,
       "open_positions": 128,
       "closed_positions": 2000,
-      "open_positions_accrued_funding_quote": 6.10929579244084,
+      "open_positions_accrued_funding_quote": 6.01335118093201,
       "metric_type": "REALIZED_QUOTE_IF_CLOSED_PLUS_SEPARATE_OPEN_FUNDING_ACCRUAL"
     }
   },
   "research_edge_metrics": {
     "classic_spot_arb": {
-      "scan_count": 11940,
-      "execution_edge_quote_sum": 6903.954580488808,
-      "last_raw_positive": 394,
-      "last_after_fees_positive": 140,
+      "scan_count": 12019,
+      "execution_edge_quote_sum": 7051.377482482525,
+      "last_raw_positive": 333,
+      "last_after_fees_positive": 87,
       "last_depth_checks": 60,
-      "last_depth_pass": 52,
-      "verification_candidates": 1,
+      "last_depth_pass": 53,
+      "verification_candidates": 0,
       "metric_type": "SUM_OF_PAPER_EDGE_EVENTS_NOT_PORTFOLIO_RETURN"
     },
     "bybit_local_relay": {
       "fresh": false,
-      "age_sec": 7154446.926,
+      "age_sec": 7175298.793,
       "spot_scan_count": 60,
       "spot_recent_bybit_event_count": 100,
       "spot_bybit_signal_count": 25,
@@ -322,37 +322,37 @@
       "metric_type": "LOCAL_BYBIT_PUBLIC_DATA_RELAY_PAPER_RESEARCH"
     },
     "leadlag": {
-      "scan_count": 89947,
-      "pending": 86,
+      "scan_count": 90629,
+      "pending": 75,
       "resolved": 1000,
-      "positive_edge_episodes": 114,
-      "paper_edge_quote_sum": 13.935346222769102,
+      "positive_edge_episodes": 119,
+      "paper_edge_quote_sum": 17.989681832976796,
       "error_count": 0,
       "last_error": null,
       "metric_type": "EPISODE_EDGE_NOT_PORTFOLIO_RETURN"
     },
     "orderbook_consensus": {
-      "pending": 34,
+      "pending": 26,
       "resolved_raw": 3000,
       "timing_valid_resolved": 3000,
       "legacy_stale_resolved": 0,
-      "mean_net_return_pct": -0.22240053126106477,
-      "mean_gross_return_pct_before_cost": 0.02759946873893523,
-      "positive_net_rate": 0.25166666666666665,
-      "long_mean_net_pct": -0.22403547843994556,
-      "long_mean_gross_pct": 0.025964521560054438,
-      "short_mean_net_pct": -0.2202998794021372,
-      "short_mean_gross_pct": 0.02970012059786281,
+      "mean_net_return_pct": -0.22487405889418646,
+      "mean_gross_return_pct_before_cost": 0.025125941105813548,
+      "positive_net_rate": 0.24733333333333332,
+      "long_mean_net_pct": -0.22585957795383943,
+      "long_mean_gross_pct": 0.02414042204616057,
+      "short_mean_net_pct": -0.22360953443864998,
+      "short_mean_gross_pct": 0.026390465561350024,
       "assumed_round_trip_cost_pct": 0.25,
       "promotion_eligible": false,
       "diagnosis": "TIMING_VALID_SIGNAL_HAS_NO_POSITIVE_NET_EDGE_AT_FROZEN_COST_ASSUMPTION",
       "metric_type": "TIMING_VALID_TRADE_RETURN_DIAGNOSTIC_NOT_PORTFOLIO_RETURN"
     },
     "arb_verifier": {
-      "verified_count": 563,
+      "verified_count": 564,
       "rejected_count": 25,
       "watch_count": 295,
-      "verified_paper_edge_quote_sum": 72.55342564872691,
+      "verified_paper_edge_quote_sum": 73.26952994320546,
       "metric_type": "IDENTITY_AND_EXECUTION_VALIDATION"
     }
   },
@@ -368,14 +368,14 @@
     }
   },
   "source_health": {
-    "arb_bybit_cloud_symbols": 130,
+    "arb_bybit_cloud_symbols": 128,
     "arb_bybit_cloud_error": null,
     "bybit_local_relay_fresh": false,
-    "bybit_local_relay_age_sec": 7154446.926,
+    "bybit_local_relay_age_sec": 7175298.793,
     "bybit_local_spot_symbols": 390,
     "bybit_local_perp_symbols": 789,
     "bybit_cloud_ws_fresh": true,
-    "bybit_cloud_ws_age_sec": 0.046,
+    "bybit_cloud_ws_age_sec": 9.342,
     "bybit_cloud_ws_ticker_symbols": 217,
     "bybit_cloud_ws_book_symbols": 127,
     "bybit_effective_source": "CLOUD_WS",
