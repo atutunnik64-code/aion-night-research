@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1798242175.786,
+  "last_processed_ts": 1798335082.182,
   "last_event_ts": {
     "AAVEUSDT": 1798241375.175,
     "AVAXUSDT": 1797553331.583,
@@ -16,21 +16,7 @@
     "BNBUSDT": 1798038947.007,
     "BTCUSDT": 1798038941.344
   },
-  "pending": [
-    {
-      "id": "AAVEUSDT:1798241375",
-      "symbol": "AAVEUSDT",
-      "venue": "Bybit",
-      "ts": 1798241375.175,
-      "due_ts": 1798244975.175,
-      "compression_ratio": 0.4226685054644372,
-      "breakout_move_pct": -0.43855069437193084,
-      "entry": 95.35,
-      "breakout_side": -1.0,
-      "fakeout_side": 1.0,
-      "round_trip_cost": 0.0012
-    }
-  ],
+  "pending": [],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
@@ -1095,12 +1081,31 @@
       "breakout_paper_equity": 99.19234740111759,
       "fakeout_net_return_pct": 3.0677876304860385,
       "fakeout_paper_equity": 100.13311295561878
+    },
+    {
+      "id": "AAVEUSDT:1798241375",
+      "symbol": "AAVEUSDT",
+      "venue": "Bybit",
+      "ts": 1798241375.175,
+      "due_ts": 1798244975.175,
+      "compression_ratio": 0.4226685054644372,
+      "breakout_move_pct": -0.43855069437193084,
+      "entry": 95.35,
+      "breakout_side": -1.0,
+      "fakeout_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "exit": 94.79,
+      "exit_ts": 1798331581.675,
+      "breakout_net_return_pct": 0.4673099108547386,
+      "breakout_paper_equity": 99.21552418462834,
+      "fakeout_net_return_pct": -0.7073099108547386,
+      "fakeout_paper_equity": 100.09770038401966
     }
   ],
-  "breakout_equity": 99.19234740111759,
+  "breakout_equity": 99.21552418462834,
   "breakout_peak": 100.52543471360197,
   "breakout_max_dd_pct": -1.326119420704186,
-  "fakeout_equity": 100.13311295561878,
+  "fakeout_equity": 100.09770038401966,
   "fakeout_peak": 100.13311295561878,
   "fakeout_max_dd_pct": -0.9814193603210897,
   "last_new_events": 0
