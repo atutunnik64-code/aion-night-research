@@ -1,22 +1,101 @@
 {
   "version": "FUNDING_RESET_BYBIT_V1",
   "rule_frozen_at": 1790832884.3532043,
-  "last_processed_ts": 1798358339.182,
+  "last_processed_ts": 1798418323.586,
   "last_event_nft": {
     "XRPUSDT": 1798243200000,
     "DOGEUSDT": 1798243200000,
     "LINKUSDT": 1798243200000,
-    "SUIUSDT": 1798243200000,
+    "SUIUSDT": 1798416000000,
     "BTCUSDT": 1798156800000,
     "ETHUSDT": 1798099200000,
     "SOLUSDT": 1798214400000,
-    "ADAUSDT": 1798214400000,
-    "LTCUSDT": 1798099200000,
+    "ADAUSDT": 1798416000000,
+    "LTCUSDT": 1798358400000,
     "AAVEUSDT": 1798041600000,
     "AVAXUSDT": 1798243200000,
-    "BNBUSDT": 1798243200000
+    "BNBUSDT": 1798416000000
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "BNBUSDT:1798358400000",
+      "symbol": "BNBUSDT",
+      "ts": 1798414878.007,
+      "funding_time_ms": 1798358400000,
+      "pre_funding_rate": 0.0001,
+      "entry": 463.43,
+      "due_ts": 1798418478.007,
+      "revert_side": -1.0,
+      "continue_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    },
+    {
+      "id": "ADAUSDT:1798358400000",
+      "symbol": "ADAUSDT",
+      "ts": 1798414878.582,
+      "funding_time_ms": 1798358400000,
+      "pre_funding_rate": -0.00027254,
+      "entry": 0.1233,
+      "due_ts": 1798418478.582,
+      "revert_side": 1.0,
+      "continue_side": -1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    },
+    {
+      "id": "LTCUSDT:1798358400000",
+      "symbol": "LTCUSDT",
+      "ts": 1798414878.386,
+      "funding_time_ms": 1798358400000,
+      "pre_funding_rate": -0.00017611,
+      "entry": 41.59,
+      "due_ts": 1798418478.386,
+      "revert_side": 1.0,
+      "continue_side": -1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    },
+    {
+      "id": "BNBUSDT:1798416000000",
+      "symbol": "BNBUSDT",
+      "ts": 1798416025.507,
+      "funding_time_ms": 1798416000000,
+      "pre_funding_rate": 0.0001,
+      "entry": 463.67,
+      "due_ts": 1798419625.507,
+      "revert_side": -1.0,
+      "continue_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    },
+    {
+      "id": "ADAUSDT:1798416000000",
+      "symbol": "ADAUSDT",
+      "ts": 1798416023.582,
+      "funding_time_ms": 1798416000000,
+      "pre_funding_rate": -0.0002468,
+      "entry": 0.1235,
+      "due_ts": 1798419623.582,
+      "revert_side": 1.0,
+      "continue_side": -1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    },
+    {
+      "id": "SUIUSDT:1798416000000",
+      "symbol": "SUIUSDT",
+      "ts": 1798416022.473,
+      "funding_time_ms": 1798416000000,
+      "pre_funding_rate": 0.0001,
+      "entry": 0.56337,
+      "due_ts": 1798419622.473,
+      "revert_side": -1.0,
+      "continue_side": 1.0,
+      "round_trip_cost": 0.0012,
+      "allocation_fraction": 0.05
+    }
+  ],
   "resolved": [
     {
       "id": "XRPUSDT:1790899200000",
