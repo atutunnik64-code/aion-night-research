@@ -1,7 +1,7 @@
 {
   "version": "BYBIT_VOLATILITY_COMPRESSION_V1",
   "rule_frozen_at": 1790847742.0372891,
-  "last_processed_ts": 1798478093.177,
+  "last_processed_ts": 1798634623.784,
   "last_event_ts": {
     "AAVEUSDT": 1798241375.175,
     "AVAXUSDT": 1797553331.583,
@@ -16,21 +16,7 @@
     "BNBUSDT": 1798038947.007,
     "BTCUSDT": 1798038941.344
   },
-  "pending": [
-    {
-      "id": "LTCUSDT:1798478082",
-      "symbol": "LTCUSDT",
-      "venue": "Bybit",
-      "ts": 1798478082.886,
-      "due_ts": 1798481682.886,
-      "compression_ratio": 0.40117078194079364,
-      "breakout_move_pct": 0.37869224943196667,
-      "entry": 39.76,
-      "breakout_side": 1.0,
-      "fakeout_side": -1.0,
-      "round_trip_cost": 0.0012
-    }
-  ],
+  "pending": [],
   "resolved": [
     {
       "id": "AAVEUSDT:1790891434",
@@ -1114,13 +1100,32 @@
       "breakout_paper_equity": 99.21552418462834,
       "fakeout_net_return_pct": -0.7073099108547386,
       "fakeout_paper_equity": 100.09770038401966
+    },
+    {
+      "id": "LTCUSDT:1798478082",
+      "symbol": "LTCUSDT",
+      "venue": "Bybit",
+      "ts": 1798478082.886,
+      "due_ts": 1798481682.886,
+      "compression_ratio": 0.40117078194079364,
+      "breakout_move_pct": 0.37869224943196667,
+      "entry": 39.76,
+      "breakout_side": 1.0,
+      "fakeout_side": -1.0,
+      "round_trip_cost": 0.0012,
+      "exit": 40.04,
+      "exit_ts": 1798631118.385,
+      "breakout_net_return_pct": 0.5842253521126751,
+      "breakout_paper_equity": 99.24450629690425,
+      "fakeout_net_return_pct": -0.8242253521126751,
+      "fakeout_paper_equity": 100.05644885284731
     }
   ],
-  "breakout_equity": 99.21552418462834,
+  "breakout_equity": 99.24450629690425,
   "breakout_peak": 100.52543471360197,
   "breakout_max_dd_pct": -1.326119420704186,
-  "fakeout_equity": 100.09770038401966,
+  "fakeout_equity": 100.05644885284731,
   "fakeout_peak": 100.13311295561878,
   "fakeout_max_dd_pct": -0.9814193603210897,
-  "last_new_events": 1
+  "last_new_events": 0
 }
